@@ -6,7 +6,7 @@ Import opendas-talend \:
     mkdir -p ~/workspace/opendas/talend/
     git init
     git clone https://github.com/ASPerience/opendas-talend.git
-    mkdir ~/install/
+    mkdir -p ~/install/
     cd (Download folder)
     cp TOS_DI-r118616-V5.5.1.zip ~/install/
     cd ~/install/
