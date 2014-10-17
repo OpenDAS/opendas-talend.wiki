@@ -27,26 +27,8 @@ Link opendas-talend to TOS
 
 ### Job Examples import
 
-Configuration files => ~/workspace/opendas/talend/Jobs/config
-
 GET \: Used to get ERP data
 
-    addressActiveMQ;127.0.0.1
-    receiverClientActiveMQ;DAS_CLIENT
-    receiverServerActiveMQ;DAS_SERVER
-    senderActiveMQ;TALEND
-    portActiveMQ;61616
-    station;GET
-    host;localhost
-    port;80
-    username;opendas
-    pwd;opendas
-    uid;1
-    hostOdoo;127.0.0.1
-    portOdoo;8069
-    usernameOdoo;admin
-    pwdOdoo;opendas
-    dbnameOdoo;opendas_data
 
 
 
