@@ -18,18 +18,37 @@ Import opendas-talend \:
     ./TOS_DI-linux-gtk-x86_64
 
 ### Configuration
+Link opendas-talend to TOS
 
-    cd /home/opendas/talend/
+    cd ~/workspace/opendas/talend/
     ./install
     
 
 
 ### Job Examples import
 
-Link opendas-talend to TOS
+Configuration files => ~/workspace/opendas/talend/config
 
-    cd /home/opendas/talend/
-    ./install
+GET \: Used to get ERP data
+
+    addressActiveMQ;127.0.0.1
+    receiverClientActiveMQ;DAS_CLIENT
+    receiverServerActiveMQ;DAS_SERVER
+    senderActiveMQ;TALEND
+    portActiveMQ;61616
+    station;GET
+    host;localhost
+    port;80
+    username;opendas
+    pwd;opendas
+    uid;1
+    hostOdoo;127.0.0.1
+    portOdoo;8069
+    usernameOdoo;admin
+    pwdOdoo;opendas
+    dbnameOdoo;opendas_data
+
+
 
 
 
