@@ -26,5 +26,10 @@ Import opendas-talend \:
 
 ### Job Examples import
 
+Link opendas-talend to TOS
+
+    cd /home/opendas/talend/
+    ./install
+
 
 
