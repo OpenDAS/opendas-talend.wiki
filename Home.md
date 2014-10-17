@@ -1,4 +1,4 @@
-### Download
+### Installation
 Source \: <a href=https://www.talend.com/download" target="_blank">https://www.talend.com/download</a>
 
 Import opendas-talend \:
