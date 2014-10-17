@@ -27,7 +27,7 @@ Link opendas-talend to TOS
 
 ### Job Examples import
 
-Configuration files => ~/workspace/opendas/talend/config
+Configuration files => ~/workspace/opendas/talend/Jobs/config
 
 GET \: Used to get ERP data
 
