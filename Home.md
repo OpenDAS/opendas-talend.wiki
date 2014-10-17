@@ -25,10 +25,21 @@ Link opendas-talend to TOS
     
 
 
-### Job Examples import
+### Job Examples
 
 GET \: Used to get ERP data
 
+    cd ~/workspace/opendas/talend/bin/
+    unzip GET_DEV_0.1.zip -d .
+    cd GET_DEV_0.1/GET_DEV/
+    sh GET_run.sh
+
+SET \: Used to set ERP data
+
+    cd ~/workspace/opendas/talend/bin/
+    unzip SET_DEV_0.1.zip -d .
+    cd SET_DEV_0.1/SET_DEV/
+    sh SET_run.sh
 
 
 
