@@ -3,9 +3,9 @@ Source \: <a href=https://www.talend.com/download" target="_blank">https://www.t
 
 Import opendas-talend \:
 
-    mkdir -p ~/workspace/opendas/talend/
-    git init
-    git clone https://github.com/ASPerience/opendas-talend.git
+    mkdir -p ~/workspace/opendas/
+    cd ~/workspace/opendas/
+    git clone https://github.com/ASPerience/opendas-talend.git talend
     mkdir -p ~/install/
     cd (Download folder)
     cp TOS_DI-r118616-V5.5.1.zip ~/install/
