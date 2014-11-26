@@ -15,6 +15,7 @@ Import opendas-talend \:
 ### Starting up
 
     cd TOS_DI-r118616-V5.5.1/
+    mkdir -p lib/java/
     ./TOS_DI-linux-gtk-x86_64
 
 ### Configuration
