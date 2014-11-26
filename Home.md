@@ -14,7 +14,7 @@ Import opendas-talend \:
 
 ### Starting up
 
-    cd TOS_DI-r118616-V5.5.1.zip/
+    cd TOS_DI-r118616-V5.5.1/
     ./TOS_DI-linux-gtk-x86_64
 
 ### Configuration
