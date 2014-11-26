@@ -20,11 +20,10 @@ Import opendas-talend \:
 
 ### Configuration
 Link opendas-talend to TOS
+
     cd ~/workspace/opendas/talend/
     (Open install.sh and modify the values with the current version of TOS)
     ./install
-    
-
 
 ### Job Examples Starting up
 
